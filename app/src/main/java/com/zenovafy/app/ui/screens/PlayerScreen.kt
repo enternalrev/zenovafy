@@ -34,7 +34,7 @@ import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.Lyrics
 import androidx.compose.material.icons.rounded.Pause
 import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.QueueMusic
+import androidx.compose.material.icons.automirrored.rounded.QueueMusic
 import androidx.compose.material.icons.rounded.Repeat
 import androidx.compose.material.icons.rounded.RepeatOne
 import androidx.compose.material.icons.rounded.Shuffle
@@ -160,7 +160,7 @@ fun PlayerScreen(
                     )
                 }
                 GlassIconButton(
-                    icon = Icons.Rounded.QueueMusic,
+                    icon = Icons.AutoMirrored.Rounded.QueueMusic,
                     contentDescription = "Open queue",
                     onClick = { showQueue = true },
                 )
@@ -346,7 +346,7 @@ fun PlayerScreen(
                 )
                 GlassPillButton(
                     text = "Queue ${state.queue.size}",
-                    icon = Icons.Rounded.QueueMusic,
+                    icon = Icons.AutoMirrored.Rounded.QueueMusic,
                     onClick = { showQueue = true },
                     modifier = Modifier.weight(1f),
                 )

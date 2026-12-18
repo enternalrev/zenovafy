@@ -12,10 +12,10 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.QueueMusic
+import androidx.compose.material.icons.automirrored.rounded.QueueMusic
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -63,7 +63,7 @@ fun PlaylistScreen(
                 verticalAlignment = Alignment.CenterVertically,
             ) {
                 GlassIconButton(
-                    icon = Icons.Rounded.ArrowBack,
+                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = "Back to library",
                     onClick = onBack,
                 )
@@ -109,7 +109,7 @@ fun PlaylistScreen(
         if (playlist.songs.isEmpty()) {
             item(key = "playlist_empty") {
                 EmptyState(
-                    icon = Icons.Rounded.QueueMusic,
+                    icon = Icons.AutoMirrored.Rounded.QueueMusic,
                     title = "This playlist is empty",
                     message = "Find a song in Search, tap its menu, and choose \"Add to playlist\".",
                     modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp),

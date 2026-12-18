@@ -38,7 +38,7 @@ class SaavnParserTest {
             SaavnParser.unescapeHtml("Tu Mil Jaaye (From &quot;KING&quot;) &amp; More &#39;90s"),
         )
         assertEquals("It’s fine", SaavnParser.unescapeHtml("It&rsquo;s fine"))
-        assertEquals("A\u00A0B", SaavnParser.unescapeHtml("A&nbsp;B"))
+        assertEquals("A B", SaavnParser.unescapeHtml("A&nbsp;B"))
         assertEquals("Music \uD83C\uDFB5", SaavnParser.unescapeHtml("Music &#x1F3B5;"))
         assertEquals("Plain text", SaavnParser.unescapeHtml("Plain text"))
         assertEquals("&unknown; stays", SaavnParser.unescapeHtml("&unknown; stays"))

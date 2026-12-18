@@ -27,7 +27,7 @@ import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.FavoriteBorder
 import androidx.compose.material.icons.rounded.History
 import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.QueueMusic
+import androidx.compose.material.icons.automirrored.rounded.QueueMusic
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -207,7 +207,7 @@ fun LibraryScreen(
                 if (playlists.isEmpty()) {
                     item(key = "playlists_empty") {
                         EmptyState(
-                            icon = Icons.Rounded.QueueMusic,
+                            icon = Icons.AutoMirrored.Rounded.QueueMusic,
                             title = "No playlists yet",
                             message = "Create a playlist and start collecting tracks for every mood.",
                             modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp),
@@ -357,7 +357,7 @@ private fun PlaylistCard(
                 contentAlignment = Alignment.Center,
             ) {
                 Icon(
-                    imageVector = Icons.Rounded.QueueMusic,
+                    imageVector = Icons.AutoMirrored.Rounded.QueueMusic,
                     contentDescription = null,
                     tint = Color.White,
                     modifier = Modifier.size(26.dp),

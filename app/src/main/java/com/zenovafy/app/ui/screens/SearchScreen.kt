@@ -25,7 +25,7 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.ArrowForward
+import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Search
@@ -159,7 +159,7 @@ fun SearchScreen(
                             }
                         }
                         GlassIconButton(
-                            icon = Icons.Rounded.ArrowForward,
+                            icon = Icons.AutoMirrored.Rounded.ArrowForward,
                             contentDescription = "Search",
                             onClick = {
                                 focusManager.clearFocus()

@@ -1,0 +1,17 @@
+# Gradle & Android
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+captures/
+.cxx/
+
+# Signing / binaries (keep secrets and local APKs out of git; CI builds & signs them)
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
